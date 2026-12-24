@@ -1,14 +1,15 @@
 {
   "program": "wakeelkas",
-  "updatedAt": "2026-12-24T06:41:00.846Z",
-  "activated": [],
+  "updatedAt": "2026-12-24T12:45:26.529Z",
+  "activated": [
+    "SCH-43C0-CC57"
+  ],
   "devices": {
     "SCH-43C0-CC57": {
-      "status": "extend",
-      "days": 5,
-      "extendId": "ext_1798094461847",
+      "status": "active",
       "note": "الثانوية الثالثه",
-      "updatedAt": "2026-12-24T06:41:00.846Z"
+      "activatedAt": "2026-12-24T12:45:26.529Z",
+      "updatedAt": "2026-12-24T12:45:26.529Z"
     }
   }
 }
