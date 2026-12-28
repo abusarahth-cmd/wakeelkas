@@ -1,6 +1,6 @@
 {
   "program": "wakeelkas",
-  "updatedAt": "2026-12-28T10:08:27.932Z",
+  "updatedAt": "2026-12-28T10:35:12.288Z",
   "activated": [
     "SCH-43C0-CC57",
     "SCH-5D6B-FEFC",
@@ -23,7 +23,7 @@
       "status": "active",
       "note": "جهازي البيت",
       "activatedAt": "2026-12-28T10:08:27.932Z",
-      "updatedAt": "2026-12-28T10:08:27.932Z"
+      "updatedAt": "2026-12-28T10:35:12.288Z"
     }
   }
 }
