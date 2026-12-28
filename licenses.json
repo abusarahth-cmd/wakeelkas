@@ -1,6 +1,6 @@
 {
   "program": "wakeelkas",
-  "updatedAt": "2026-12-28T07:25:47.186Z",
+  "updatedAt": "2026-12-28T10:08:06.209Z",
   "activated": [
     "SCH-43C0-CC57",
     "SCH-5D6B-FEFC"
@@ -17,6 +17,13 @@
       "note": "ابتدائية 25 الخرج",
       "activatedAt": "2026-12-28T07:25:47.186Z",
       "updatedAt": "2026-12-28T07:25:47.186Z"
+    },
+    "SCH-A8C6-A960": {
+      "status": "extend",
+      "days": 5,
+      "extendId": "ext_1798452486797",
+      "note": "جهازي البيت",
+      "updatedAt": "2026-12-28T10:08:06.209Z"
     }
   }
 }
