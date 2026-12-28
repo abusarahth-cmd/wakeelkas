@@ -1,17 +1,10 @@
 {
   "program": "wakeelkas",
-  "updatedAt": "2026-12-28T10:52:16.332Z",
+  "updatedAt": "2026-12-28T10:52:44.084Z",
   "activated": [
-    "SCH-43C0-CC57",
     "SCH-5D6B-FEFC"
   ],
   "devices": {
-    "SCH-43C0-CC57": {
-      "status": "active",
-      "note": "الثانوية الثالثه",
-      "activatedAt": "2026-12-24T12:45:26.529Z",
-      "updatedAt": "2026-12-24T12:45:26.529Z"
-    },
     "SCH-5D6B-FEFC": {
       "status": "active",
       "note": "ابتدائية 25 الخرج",
